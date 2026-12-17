@@ -9,8 +9,7 @@
 
 main:
   - title: "Publications"
-    #url: /publications/
-    url: https://www.researchgate.net/profile/Lorenzo-Tomada?ev=hdr_xprf
+    url: /publications/
 
   # - title: "Contacts"
   #   url: /contacts/

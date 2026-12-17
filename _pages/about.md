@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 Hi! My name is Lorenzo, and I am a Ph.D. student at [SISSA](https://www.sissa.it/).
-My research interests lie in Scientific Machine Learning; over the past couple of years, I have worked on latent dynamics models, graph neural networks, and neural operators.
+My research interests lie in Scientific Machine Learning. I am currently working on meshless latent dynamics models, graph neural networks, and neural operators.
 
 If you are interested in my work, please feel free to reach out at: ltomada@sissa.it
 
